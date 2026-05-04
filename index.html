@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Health Clinic</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#f8f6ff;
+scroll-behavior:smooth;
+}
+
+nav{
+position:fixed;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-between;
+padding:15px 30px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+nav b{color:#6c5ce7}
+nav a{margin:0 10px;text-decoration:none;color:#6c5ce7}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(108,92,231,0.6),rgba(108,92,231,0.6)),
+url('https://images.unsplash.com/photo-1576765608866-5b51046452be') center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.btn{
+background:white;
+color:#6c5ce7;
+padding:12px 22px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:90px 20px;
+max-width:1100px;
+margin:auto;
+opacity:0;
+transform:translateY(60px);
+transition:0.8s ease;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h2{color:#6c5ce7}
+
+.flex{display:flex;flex-wrap:wrap;gap:20px}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+line-height:1.9;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+.service{
+flex:1 1 280px;
+background:white;
+padding:30px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.doctor{
+flex:1 1 250px;
+text-align:center;
+}
+
+.doctor img{
+width:100%;
+border-radius:12px;
+}
+
+.rating{color:gold}
+
+.accordion .item{
+background:white;
+margin-bottom:15px;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.04);
+}
+
+.accordion-btn{
+width:100%;
+padding:18px;
+background:#6c5ce7;
+color:white;
+border:none;
+text-align:left;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+.accordion-btn:hover{
+background:#574bda;
+}
+
+.content{
+display:none;
+padding:20px;
+line-height:1.9;
+animation:fade 0.4s ease;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(8px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+footer{
+background:#6c5ce7;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<b>GLOBAL HEALTH CLINIC</b>
+<div>
+<a href="#about">Tentang</a>
+<a href="#services">Layanan</a>
+<a href="#doctors">Dokter</a>
+<a href="#edukasi">Informasi</a>
+<a href="#contact">Kontak</a>
+</div>
+</nav>
+
+<div class="hero">
+<div>
+<h1>Standar Kesehatan Global untuk Keluarga Anda</h1>
+<p>Pelayanan Medis Profesional, Cepat, dan Terpercaya</p>
+<a class="btn">Chat Admin Klinik</a>
+</div>
+</div>
+
+<!-- ================= TENTANG (DIPERBAIKI & DIPANJANGKAN LAGI) ================= -->
+<section id="about">
+<h2>Tentang Kami</h2>
+<div class="card">
+
+<p>
+Global Health Clinic merupakan fasilitas layanan kesehatan modern yang mengintegrasikan teknologi digital dengan pelayanan medis profesional untuk memberikan kemudahan akses kesehatan bagi masyarakat luas. Kami hadir sebagai solusi kesehatan yang tidak hanya berfokus pada pengobatan, tetapi juga pada pencegahan penyakit serta peningkatan kualitas hidup pasien secara menyeluruh.
+</p>
+
+<p>
+Kami didukung oleh tenaga medis yang kompeten dan berpengalaman serta sistem pelayanan berbasis standar klinik nasional dan internasional. Pendekatan kami meliputi promotif, preventif, kuratif, dan rehabilitatif untuk memastikan setiap pasien mendapatkan layanan terbaik sesuai kebutuhan medis.
+</p>
+
+<p>
+Komitmen kami adalah memberikan pelayanan kesehatan yang aman, cepat, akurat, dan terpercaya dengan mengutamakan keselamatan pasien serta kualitas pelayanan berbasis bukti ilmiah.
+</p>
+
+<h3>Mengapa Memilih Kami?</h3>
+<ul>
+<li>✔ Tenaga medis profesional</li>
+<li>✔ Pelayanan cepat dan responsif</li>
+<li>✔ Teknologi kesehatan modern</li>
+<li>✔ Fasilitas lengkap</li>
+<li>✔ Sistem pelayanan terintegrasi</li>
+</ul>
+
+</div>
+</section>
+
+<!-- ================= LAYANAN (TETAP PROFESIONAL) ================= -->
+<section id="services">
+<h2>Layanan Kami</h2>
+<div class="flex">
+
+<div class="service">
+<h3>Klinik Umum</h3>
+<p>Pemeriksaan kesehatan dasar dan penanganan penyakit umum.</p>
+</div>
+
+<div class="service">
+<h3>Laboratorium</h3>
+<p>Analisis darah, urin, dan pemeriksaan penunjang medis.</p>
+</div>
+
+<div class="service">
+<h3>Vaksinasi</h3>
+<p>Imunisasi untuk pencegahan penyakit menular.</p>
+</div>
+
+<div class="service">
+<h3>Kesehatan Mental</h3>
+<p>Konsultasi psikologi dan psikiatri profesional.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ================= DOKTER (JADWAL DIPERBAIKI) ================= -->
+<section id="doctors">
+<h2>Tim Dokter Kami</h2>
+<div class="flex">
+
+<div class="card doctor">
+<img src="doctor1.jpg">
+<b>dr. Nurul Fitri Annisa, S.Ked</b>
+<p>Dokter Umum</p>
+<p>Senin - Jumat | 08.00 - 14.00</p>
+</div>
+
+<div class="card doctor">
+<img src="doctor2.jpg">
+<b>dr. Fitrah Zulastri, S.Gz</b>
+<p>Dokter Gizi Klinik</p>
+<p>Senin, Rabu, Jumat | 14.00 - 20.00</p>
+</div>
+
+<div class="card doctor">
+<img src="doctor3.jpg">
+<b>dr. Zakia Daraja, Sp.PD</b>
+<p>Spesialis Penyakit Dalam</p>
+<p>Selasa & Kamis | 09.00 - 15.00</p>
+</div>
+
+<div class="card doctor">
+<img src="doctor4.jpg">
+<b>dr. Siti Sahra Ramadhani, M.Psi</b>
+<p>Spesialis Kesehatan Jiwa</p>
+<p>Senin - Sabtu | 10.00 - 17.00</p>
+</div>
+
+</div>
+</section>
+
+<!-- ================= INFORMASI KESEHATAN (FULL LENGKAP HALODOC STYLE) ================= -->
+<section id="edukasi">
+<h2>Informasi Kesehatan</h2>
+<div class="accordion">
+
+<div class="item">
+<button class="accordion-btn">Apa Itu Kesehatan Mental?</button>
+<div class="content">
+<p>Kesehatan mental adalah kondisi kesejahteraan emosional, psikologis, dan sosial...</p>
+<p>Mempengaruhi cara berpikir, merasakan, dan bertindak seseorang.</p>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Pentingnya Kesehatan Mental</button>
+<div class="content">
+<ul>
+<li>Meningkatkan kualitas hidup</li>
+<li>Mengurangi stres</li>
+<li>Meningkatkan fokus</li>
+<li>Menjaga hubungan sosial</li>
+</ul>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Penyebab Gangguan Mental</button>
+<div class="content">
+<ul>
+<li>Genetik</li>
+<li>Trauma</li>
+<li>Stres berat</li>
+<li>Zat adiktif</li>
+</ul>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Faktor Risiko</button>
+<div class="content">
+<ul>
+<li>Lingkungan buruk</li>
+<li>Isolasi sosial</li>
+<li>Masalah ekonomi</li>
+</ul>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Gejala</button>
+<div class="content">
+<ul>
+<li>Cemas</li>
+<li>Sedih berkepanjangan</li>
+<li>Gangguan tidur</li>
+</ul>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Diagnosis</button>
+<div class="content">
+<ul>
+<li>Wawancara klinis</li>
+<li>Tes psikologi</li>
+</ul>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Pengobatan</button>
+<div class="content">
+<ul>
+<li>Terapi CBT</li>
+<li>Obat psikiatri</li>
+</ul>
+</div>
+</div>
+
+<div class="item">
+<button class="accordion-btn">Pencegahan</button>
+<div class="content">
+<ul>
+<li>Olahraga</li>
+<li>Tidur cukup</li>
+<li>Mindfulness</li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- ================= KONTAK (DIPERBAIKI LENGKAP) ================= -->
+<section id="contact">
+<h2>Kontak Klinik</h2>
+<div class="card">
+<p>📍 Jl. Kesehatan No.123, Makassar, Sulawesi Selatan, Indonesia</p>
+<p>📞 0812-3456-7890</p>
+<p>📧 globalhealthclinic@gmail.com</p>
+<p>📷 Instagram: @globalhealthclinic</p>
+
+<iframe src="https://www.google.com/maps?q=Makassar&output=embed" width="100%" height="250"></iframe>
+</div>
+</section>
+
+<footer>
+<p><b>Global Health Clinic</b></p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+document.querySelectorAll('.accordion-btn').forEach(btn=>{
+btn.addEventListener('click',()=>{
+const c=btn.nextElementSibling;
+c.style.display=c.style.display==='block'?'none':'block';
+});
+});
+
+window.addEventListener('scroll',()=>{
+document.querySelectorAll('section').forEach(sec=>{
+if(window.scrollY > sec.offsetTop - 300){
+sec.classList.add('show');
+}
+});
+});
+</script>
+
+</body>
+</html>
